@@ -1,0 +1,14 @@
+# Node & Environment variables
+node_modules/
+.env
+
+# Flutter & Dart build artifacts
+.dart_tool/
+.idea/
+build/
+.pub-cache/
+.pub/
+*.iml
+
+# OS generated files
+.DS_Store
