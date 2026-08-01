@@ -16,7 +16,7 @@ class ChatProvider with ChangeNotifier {
   // BASE URL Backend Node.js
   // Untuk iOS Emulator: http://127.0.0.1:3000
   // Untuk HP Samsung (Android fisik): Gunakan IP Laptop (contoh: http://192.168.x.x:3000)
-  String _baseUrl = "http://192.168.1.153:3000";
+  String _baseUrl = "http://192.168.1.13:3000";
 
   void setBaseUrl(String url) {
     _baseUrl = url;
